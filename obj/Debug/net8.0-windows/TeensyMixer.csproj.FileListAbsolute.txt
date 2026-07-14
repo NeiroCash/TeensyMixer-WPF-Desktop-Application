@@ -57,3 +57,4 @@ C:\Users\neiro\source\repos\TeensyMixer\TeensyMixer\obj\Debug\net8.0-windows\Tee
 C:\Users\neiro\source\repos\TeensyMixer\TeensyMixer\obj\Debug\net8.0-windows\TeensyMi.92DEAD92.Up2Date
 C:\Users\neiro\source\repos\TeensyMixer\TeensyMixer\obj\Debug\net8.0-windows\TeensyMixer.genruntimeconfig.cache
 C:\Users\neiro\source\repos\TeensyMixer\TeensyMixer\obj\Debug\net8.0-windows\ref\TeensyMixer.dll
+C:\Users\neiro\source\repos\TeensyMixer\TeensyMixer\obj\Debug\net8.0-windows\TeensyMixer.sourcelink.json
