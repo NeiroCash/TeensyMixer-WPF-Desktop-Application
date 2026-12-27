@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TeensyMixer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f07bc319caf21b8c0f23658220bfe3faafa580b2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b328623a6bf177e6f2f6b9e99ef6057f06bd400")]
 [assembly: System.Reflection.AssemblyProductAttribute("TeensyMixer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TeensyMixer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
